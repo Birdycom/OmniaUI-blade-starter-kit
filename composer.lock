@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4c08880d3d3b63e20299000876c7cabd",
+    "content-hash": "255b2f7ef5f2e2030abda93d43adb4e8",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -64,16 +64,16 @@
         },
         {
             "name": "birdycom/omniaui-laravel",
-            "version": "v0.19.6",
+            "version": "v0.19.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Birdycom/OmniaUI-Laravel.git",
-                "reference": "76d0bf338e7d711a01d0f4689ed8b1d2bb276314"
+                "reference": "817bcaaf981c906c110b95dbb36bc2cbbd093175"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Laravel/zipball/76d0bf338e7d711a01d0f4689ed8b1d2bb276314",
-                "reference": "76d0bf338e7d711a01d0f4689ed8b1d2bb276314",
+                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Laravel/zipball/817bcaaf981c906c110b95dbb36bc2cbbd093175",
+                "reference": "817bcaaf981c906c110b95dbb36bc2cbbd093175",
                 "shasum": ""
             },
             "require": {
@@ -123,8 +123,8 @@
                 "issues": "https://github.com/Birdycom/OmniaUI/issues",
                 "source": "https://github.com/Birdycom/OmniaUI/tree/main/php-packages/omniaui-laravel"
             },
-            "time": "2026-12-25T18:28:37+00:00",
-            "published-time": "2026-12-25T20:38:54+00:00"
+            "time": "2026-12-27T10:54:31+00:00",
+            "published-time": "2026-12-27T10:55:39+00:00"
         },
         {
             "name": "brick/math",
